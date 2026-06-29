@@ -1,0 +1,68 @@
+.section{
+    position:relative;
+    width:500px;
+    height: 500px;
+
+}
+/* Oval Blob */
+.section::before{
+    content:" ";
+    position: absolute;
+    width: 320px;
+    height: 400px;
+    background: linear-gradient(135deg,#ff9966,#ff5e62);
+    border-radius: 50%;
+    filter: blur(25px);
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%,-50%);
+    animation: blowMove 4s ease-in-out infinite;
+}
+/* floating cards */
+.floating-card{
+    position: absolute;
+    background: white;
+    padding: 12px 12px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0,1.5);
+    font-family: sans-serif;
+    font-weight: 600;
+    animation: float 3s ease-in-out infinite;
+} 
+ /*top left  */
+ .card-1{
+    top:70px;
+    left: 20px;
+    animation-delay: 0s;
+ }
+ /* top right */
+ .card-2{
+    top: 12px;
+    right: 10px;
+    animation-delay: 1s;
+ }
+ /* bottom left */
+ .card-3{
+    bottom: 80px;
+    left: 60px;
+    animation-delay: 2s;
+ }
+ /* card animation */
+ @keyframes float{
+    0%,100%{
+        transform: translate(0);
+    }
+    50%{
+        transform: translateY(-15px);
+    }
+ }
+ /* blob animation */
+ @keyframes blobMover{
+    0%, 100%{
+        transform: translate(-50%, -50%) translateY(0);
+    }
+    50%{
+        transform: translate(-50%,-50%) translateY(-20px);
+    }
+ }
+
+

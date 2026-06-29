@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // array is ds that is used to continuous memory location.it can store any types of value
+
+        // let arr = [10,20,30,40,50,"priya","true","null"]
+        // console.log(arr);
+        // slice(start,end-1)  //sort,reverse , concat, join
+        // console.log(arr.slice(0,4));  // slicing means cutting some part of array 
+    //   .console.log(arr.sort().reverse());   // method chaining
+
+    // let nums =[12,10.24,45,67,11]
+    // console.log(nums.sort()) 
+    // console.log(nums.sort(a,b => a-b));
+    //     console.log(nums.sort(a,b => b-a));
+
+    // array adv methods: map,filter,reduce,find,spread,&reset 
+    // call back aata hai 
+    //what is call back?  
+//    call back is function inside another function wating for execution.
+       
+//    combineArr.map((el) => {
+//     console.log(el+12) 
+//     })
+
+
+    // let number = [23,44,64,74,33,67,345];
+    // let filteredNumber = number.filter((el) => el%2 ==0);
+    // console.log(filteredNumber)
+
+
+    // reduce : it reduce the array into the singlse element ,here it has some accumulateed value and it also return the acculated value
+    
+        // let number = [23,44,64,74,33,67,345]
+    // let sum = number.reduce((acc,el)=>{
+    //     acc=acc+el;
+    //     return acc;   // write in console sum then ans give
+    // })
+    
+    // spread:it is used to copy an array,or add element in the array
+    //   let copy=[...number,"ayush","rahul"]
+
+    //   rest: it is used for multiple arrgument of function.
+    // function printNumber(...args){
+    //     console.log(args)
+    // }
+
+    //  object: it is a pair of key and value
+    let obj ={
+        name:"jitesh",
+        city:"banglore",
+        age : 31
+    }
+    console.log(obj)
+    console.table(obj)
+
+    //  how we can access the value of object 
+
+    //  method1 :using .keyname method
+
+    console.log(obj.name)
+    // m2:  //  method1 :using ["keyname"] method
+
+       console.log(obj["name"])
+
+    //    how to delete element ?
+       delete obj.age
+    //    if i want to add element
+    obj["skill"]= "react"
+    console.log(obj)
+
+    // math function : pi,ceil,floor,randoms,abs,min,max
+
+    </script>
+</body>
+</html>

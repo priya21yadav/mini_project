@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //  asynchronous & synchronous programming
+        // asynchronous pgm means their some wait time in the code
+        // for eg. api calls, promisis, settimeout,setinternval
+        // synchronous pgm : means that it execute line by line
+        // settimeout means code will run after some delay
+        setTimeout(() => {
+            console.log("hello")
+        },3000)
+
+        // setintterval means it will run on every interval. 
+        // let id=setInterval(()=>{
+        //     console.log("heeee")
+        //     console.log("hbiovhkjf")
+        // },3000)
+         
+         // synchronous pgm : means that it execute line by line
+        // console.log("hello")
+        // console.log("hii")
+        // console.log("how r u?")
+
+        // deep copy and shallow copy
+        let arr =[10,20,30,40,50,60]
+        // let copy=arr;      //this copy is reference of the array element 
+        // copy[384]
+
+        // shallow copy
+
+        // let copy=[...arr];   //array is copied without any previous reference
+        // copy[3 ]=140
+
+        // deep copy :here all the level are copied without any previous reference 
+
+        // json.stringfy():it conveert the arr  or object into string
+        // json.parse():it convert using tojson element 
+        let copy= JSON.parse(JSON.stringify(arr))
+        
+        console.log("copy",copy)
+        console.log("original",arr)
+
+        // promise: full or fail
+        // we use promise to eleminate the callback hell.
+
+        // what is call back hell?
+        // callback hell means a caalback inside another that inside another callback and so on 
+
+        // function dataSave(data,success,failure){
+        //     let internetSpeed=Math.ceil(Math.random()*10);
+
+        //     if(internetSpeed>4){
+        //         success(internetSpeed)
+        //     }
+        //     else{
+        //         failure(internetSpeed)
+        //     }
+        // }
+           
+        // dataSave("jatin",(s)=>{
+        //     console.log("data1 saved",s)
+        //     dataSave("kashish",(s)=>{
+        //         console.log("data 2 saved");
+                
+        //     },(f) => {
+        //         console.log("less internet speed",f)
+        //     }, (f) => {
+        //         console.log("less inteenet speed",f)
+        //     })
+        // })      //old method
+
+        // promises
+
+        function dataSave(data){
+            return new promise((res,rej) =>{
+                
+            })
+
+        }
+
+    </script>
+</body>
+</html>

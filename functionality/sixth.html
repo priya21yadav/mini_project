@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+  <!-- what is api --> 
+   <script>
+    //  get 
+    //put
+    // post
+    // patch delete
+    // here we fetch data using:fetch()
+    let url ="https://catfact.ninja/fact"
+    //  fetch(url)
+    //  .then((res)=>{
+    //     console.log(res)
+    //     return res.json()  //promise:then &catch
+
+    //  })
+    //  .then((data)=>{
+    //     console.log(data)
+    //  })
+    //  .catch((err)=>{
+    //     console.log(err)
+    //  })
+    
+    // asyn &await
+    // async:it converts any function into the promise
+        // await: it handle all the promises ,but only used when their is used of async kewword at  top level
+ async function fetchingData(){
+    let res=await fetch(url)
+    let data= await res.json()
+    console.log(data)
+ }
+ fetchingData()
+
+
+   </script>
+</body>
+</html>
